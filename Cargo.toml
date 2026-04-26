@@ -1,0 +1,11 @@
+[package]
+name = "qr_generator"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+base64 = "0.22"
+eframe = "0.33"
+image = { version = "0.25", default-features = false, features = ["bmp", "ico", "jpeg", "png", "webp"] }
+qrcode = "0.14"
+rfd = "0.15"
